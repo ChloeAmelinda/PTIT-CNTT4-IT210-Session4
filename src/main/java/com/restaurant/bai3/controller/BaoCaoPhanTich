@@ -1,0 +1,5 @@
+Lựa chọn: Em chọn Cách A (/bai3/orders/{id}) vì số
+5 đóng vai trò là định danh tài nguyên trực tiếp trong cấu trúc đường dẫn (URI Path).
+
+Lý do: Cách này tuân thủ tiêu chuẩn RESTful, giúp URL sạch sẽ,
+tường minh và thể hiện đúng mối quan hệ phân cấp giữa đối tượng và định danh.
